@@ -1,0 +1,14 @@
+# Copy to google-ads.yaml and fill in. Never commit the filled-in file.
+#
+# developer_token   API Center in your Google Ads manager account
+# client_id/secret  OAuth 2.0 Client ID (Desktop app) from a Google Cloud
+#                   project with the Google Ads API enabled
+# refresh_token     python -m google.ads.googleads.util.generate_user_credentials
+# login_customer_id Your manager account ID, digits only, no dashes
+
+developer_token: INSERT_DEVELOPER_TOKEN
+client_id: INSERT_OAUTH_CLIENT_ID
+client_secret: INSERT_OAUTH_CLIENT_SECRET
+refresh_token: INSERT_REFRESH_TOKEN
+login_customer_id: "INSERT_MANAGER_ACCOUNT_ID_NO_DASHES"
+use_proto_plus: True

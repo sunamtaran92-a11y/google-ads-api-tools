@@ -1,0 +1,10 @@
+# Credentials. Never commit.
+google-ads.yaml
+*.yaml
+!google-ads.yaml.example
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
