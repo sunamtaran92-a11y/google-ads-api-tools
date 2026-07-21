@@ -86,8 +86,12 @@ Python · `google-ads` 31.1.0 (API v24) · `mcp` (FastMCP) · OAuth 2.0 user aut
 
 ## Access level
 
-Runs under Test Account Access. `list_accessible_customers` returns live results.
-Calls against non-test accounts return `The developer token is only approved for use with test accounts` — expected at this level, for both reads and writes.
+Runs under Explorer Access. `list_accessible_customers` and GAQL reads against
+production accounts return live results. Keyword planning (`KeywordPlanIdeaService`)
+and account creation (`CustomerService.CreateCustomerClient`) return
+`This method is not allowed for use with explorer access. Please apply for basic or standard access.` —
+the two capabilities Basic Access unblocks. Explorer also caps production usage at
+2,880 operations per day; Basic raises this to 15,000.
 
 ## Setup
 
